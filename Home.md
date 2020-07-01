@@ -4,7 +4,8 @@ Welcome to the MedTaggerWeb wiki!
 ![N3C NLP Architecture](https://github.com/ymnliu/MedTaggerWeb/blob/rest/doc/n3c-nlp-arch.png)
 
 ## Things to do
-1. To tentatively name the TODOs:
+To tentatively name the TODOs:
+
 1. OMOP File System Reader 
 1. OMOP Note Reader
 1. Ontology Dictionary Generator GUI
